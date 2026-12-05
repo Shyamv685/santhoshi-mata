@@ -18,7 +18,7 @@ html {
 }
 body {
     margin: 0;
-    font-family: Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+    font-family: Inter,ui-sans-serif,system-ui,-apple-system,"poppins","Segoe UI",Arial,sans-serif,"montserrat","Helvetica Neue";
     color: var(--ink);
     background: #fff;
     line-height: 1.55;
@@ -262,15 +262,18 @@ h1 span {
     font-size: 12px;
 }
 .hero-contact {
+    align-items: center;
     margin-top: 15px;
+    margin-left:70px;
     background: var(--navy);
     color: #fff;
     border-radius: 15px;
-    padding: 14px 16px;
+    padding: 14px 56px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
+    width: 280px;
 }
 .hero-contact small {
     display: block;
